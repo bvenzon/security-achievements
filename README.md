@@ -20,6 +20,7 @@ Selected public cybersecurity recognitions and contributions.
 - Ericsson - https://www.ericsson.com/en/about-us/security/vulnerability-reporting-form/acknowledgements
 - Université de Strasbourg - https://www.unistra.fr/.well-known/hall-of-fame.txt
 - University of Groningen - https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure?lang=en
+- Universiteit Utrecht - https://www.uu.nl/organisatie/it/hall-of-fame-verantwoorde-openbaarmaking
 
 ## Articles
 
