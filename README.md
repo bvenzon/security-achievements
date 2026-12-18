@@ -26,7 +26,7 @@ Selected public cybersecurity recognitions and contributions.
 
 - [Diagnóstico de risco: por dentro das ameaças digitais no setor de saúde](https://www.scunna.com/diagnostico-de-risco-por-dentro-das-ameacas-digitais-no-setor-de-saude/) (in Portuguese)
 - [Honeypot: mais que armadilhas, inteligência de ameaças](https://www.scunna.com/honeypot-mais-que-armadilhas-inteligencia-de-ameacas/) (in Portuguese)
-- https://medium.com/@bvenzon/the-easiest-vulnerability-ive-ever-found-exposed-grafana-instances-with-default-credentials-14143f4dd822?postPublishedType=initial (In English)
+- [The Easiest Vulnerability I’ve Ever Found: Exposed Grafana Instances with Default Credentials](https://medium.com/@bvenzon/the-easiest-vulnerability-ive-ever-found-exposed-grafana-instances-with-default-credentials-14143f4dd822?postPublishedType=initial) (In English)
 
 ## TryHackMe Room I Created
 
