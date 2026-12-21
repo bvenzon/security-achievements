@@ -24,9 +24,10 @@ Selected public cybersecurity recognitions and contributions.
 
 ## Articles
 
+- [The Anatomy of a DDoS Attack: How to Defend Layers 3, 4, and 7](https://medium.com/@bvenzon/the-anatomy-of-a-ddos-attack-how-to-defend-layers-3-4-and-7-a42a7f126f92) (In English)
+- [The Easiest Vulnerability I’ve Ever Found: Exposed Grafana Instances with Default Credentials](https://medium.com/@bvenzon/the-easiest-vulnerability-ive-ever-found-exposed-grafana-instances-with-default-credentials-14143f4dd822?postPublishedType=initial) (In English)
 - [Diagnóstico de risco: por dentro das ameaças digitais no setor de saúde](https://www.scunna.com/diagnostico-de-risco-por-dentro-das-ameacas-digitais-no-setor-de-saude/) (in Portuguese)
 - [Honeypot: mais que armadilhas, inteligência de ameaças](https://www.scunna.com/honeypot-mais-que-armadilhas-inteligencia-de-ameacas/) (in Portuguese)
-- [The Easiest Vulnerability I’ve Ever Found: Exposed Grafana Instances with Default Credentials](https://medium.com/@bvenzon/the-easiest-vulnerability-ive-ever-found-exposed-grafana-instances-with-default-credentials-14143f4dd822?postPublishedType=initial) (In English)
 
 ## TryHackMe Room I Created
 
